@@ -7,4 +7,4 @@
 | Owner measurements | Outer shell, corner radius, LCD bezel | CC BY-SA 4.0 (this project) |
 
 When adding data, record the source and license here and in
-[NOTICE.md](https://github.com/kurogedelic/Doppel-1/blob/main/NOTICE.md).
+[NOTICE.md](https://github.com/kurogedelic/FM-1_CustomHardware/blob/main/NOTICE.md).

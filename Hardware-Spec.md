@@ -1,8 +1,8 @@
 # Hardware spec (FM-1)
 
 Authoritative numbers live in
-[`cad/fm1_body.scad`](https://github.com/kurogedelic/Doppel-1/blob/main/cad/fm1_body.scad) and
-[`src/lib/fm1-spec.ts`](https://github.com/kurogedelic/Doppel-1/blob/main/src/lib/fm1-spec.ts). All values in millimetres.
+[`cad/fm1_body.scad`](https://github.com/kurogedelic/FM-1_CustomHardware/blob/main/cad/fm1_body.scad) and
+[`src/lib/fm1-spec.ts`](https://github.com/kurogedelic/FM-1_CustomHardware/blob/main/src/lib/fm1-spec.ts). All values in millimetres.
 
 ## Shell (measured, plastic only)
 
